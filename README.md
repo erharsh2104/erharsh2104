@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi, I’m Harsh  
 
-<!--
-**erharsh2104/erharsh2104** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on Machine Learning projects  
+- 🌱 I’m learning Neural Networks and Deep Learning  
+- 💬 Ask me about Python, Data Science, and AI  
+- 📫 Reach me at: harsh@example.com  
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 GitHub Stats
+![Harsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=harsh123&show_icons=true&theme=radical)
