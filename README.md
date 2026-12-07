@@ -125,10 +125,11 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=erharsh2104&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erharsh2104&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=erharsh2104&theme=tokyonight" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=erharsh2104&theme=tokyonight" alt="Top languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=erharsh2104&theme=tokyonight" alt="Repos per language" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=erharsh2104&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=erharsh2104&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
