@@ -5,9 +5,12 @@
 ### AI & Data Science Student · IIIT Raichur
 **I build ML systems, LLM-powered apps and data tools, from research notebooks to deployed products.**
 
-[![Email](https://img.shields.io/badge/Email-tripathiharsh2104@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tripathiharsh2104@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-erharsh2104-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erharsh2104)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-erharsh21iiitr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erharsh21iiitr/)
+<p align="center">
+<a href="mailto:tripathiharsh2104@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/erharsh2104"><img src="https://cdn.simpleicons.org/github/181717" width="36" height="36" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/erharsh21iiitr/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" /></a>
+</p>
+
 ![Profile Views](https://komarev.com/ghpvc/?username=erharsh2104&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
 </div>
