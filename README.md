@@ -7,7 +7,7 @@
 
 <p align="center">
 <a href="mailto:tripathiharsh2104@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/erharsh2104"><img src="https://cdn.simpleicons.org/github/181717" width="36" height="36" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/erharsh2104"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF"><img src="https://cdn.simpleicons.org/github/181717" width="36" height="36" alt="GitHub" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/erharsh21iiitr/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" /></a>
 </p>
 
