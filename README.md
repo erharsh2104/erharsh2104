@@ -6,7 +6,7 @@
 **I build ML systems, LLM-powered apps and data tools, from research notebooks to deployed products.**
 
 <p align="center">
-<a href="mailto:tripathiharsh2104@gmail.com"><img src="https://img.shields.io/badge/tripathiharsh2104@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=tripathiharsh2104@gmail.com"><img src="https://img.shields.io/badge/tripathiharsh2104@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/erharsh2104"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF"><img src="https://cdn.simpleicons.org/github/181717" width="28" height="28" alt="GitHub" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/erharsh21iiitr/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28" height="28" alt="LinkedIn" /></a>
 </p>
@@ -148,7 +148,7 @@ I'm open to internships, collaborations and conversations about AI.
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tripathiharsh2104@gmail.com)
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=tripathiharsh2104@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erharsh21iiitr/)
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erharsh2104)
 
