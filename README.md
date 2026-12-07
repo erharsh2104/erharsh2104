@@ -6,9 +6,9 @@
 **I build ML systems, LLM-powered apps and data tools, from research notebooks to deployed products.**
 
 <p align="center">
-<a href="mailto:tripathiharsh2104@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/erharsh2104"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF"><img src="https://cdn.simpleicons.org/github/181717" width="36" height="36" alt="GitHub" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/erharsh21iiitr/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" /></a>
+<a href="mailto:tripathiharsh2104@gmail.com"><img src="https://img.shields.io/badge/tripathiharsh2104@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/erharsh2104"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF"><img src="https://cdn.simpleicons.org/github/181717" width="28" height="28" alt="GitHub" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/erharsh21iiitr/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28" height="28" alt="LinkedIn" /></a>
 </p>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=erharsh2104&label=Profile%20Views&color=0e75b6&style=for-the-badge)
