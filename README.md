@@ -7,6 +7,7 @@
 
 [![Email](https://img.shields.io/badge/Email-tripathiharsh2104@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tripathiharsh2104@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-erharsh2104-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erharsh2104)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-erharsh21iiitr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erharsh21iiitr/)
 ![Profile Views](https://komarev.com/ghpvc/?username=erharsh2104&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
 </div>
@@ -145,6 +146,7 @@ I'm open to internships, collaborations and conversations about AI.
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tripathiharsh2104@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erharsh21iiitr/)
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erharsh2104)
 
 *Thanks for stopping by! If something here is useful or interesting, a ⭐ on a repo is always appreciated.*
